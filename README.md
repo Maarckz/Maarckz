@@ -19,6 +19,7 @@
 
 <!-- COUNT VISITANTES -->
 <div align="center">
+  ![Views](https://yourdomain.com/svg/count/2/Repository%20Views/your-repo)
   <img src="https://komarev.com/ghpvc/?username=maarckz&label=Visitantes&color=blueviolet&style=for-the-badge" width="120"/>
 </div>
 
