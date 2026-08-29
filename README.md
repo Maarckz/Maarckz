@@ -19,7 +19,6 @@
 
 <!-- COUNT VISITANTES -->
 <div align="center">
-  ![Views](https://ishan-rest.vercel.app/svg/count/2/Repository%20Views/Maarckz)
   <img src="https://komarev.com/ghpvc/?username=maarckz&label=Visitantes&color=blueviolet&style=for-the-badge" width="120"/>
 </div>
 
