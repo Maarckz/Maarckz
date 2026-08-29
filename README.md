@@ -60,12 +60,12 @@
   <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=maarckz&theme=onestar&row=1&column=6&no-bg=true&no-frame=true"/>
 </div>
 
-<!-- GRAFICO COMMITS -->
+<!-- GRAFICO COMMITS 
 <div align="center">
   <a href="https://github.com/Maarckz">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=maarckz&theme=github-compact&custom_title=%20&hide_border=true"/>
   </a>
-</div>
+</div>-->
 
 <!-- FOOTER -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:e61c9b,100:10002B"/>
