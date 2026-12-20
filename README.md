@@ -42,7 +42,11 @@
   </a>
 </div>
 
-<script src="https://tryhackme.com/badge/t/1af0ad91a46bd6665dfafb4a459d87f38267c5b2d7fb817327b91b3c4832532d0cc4d45ee1945c5190d684483d1a195c?theme=dark"></script>
+<div align="center">
+  <a href="https://tryhackme.com/p/Maarckz">
+    <img src="https://cdn-images.tryhackme.com/public-profile/Maarckz/badge-dark-0fcead3454c0.png" alt="Maarckz's TryHackMe badge." width="400">
+  </a>
+</div>
 
 <br>
 
