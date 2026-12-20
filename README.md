@@ -35,16 +35,12 @@
   <img src="https://skillicons.dev/icons?i=docker,django,nginx,git,vscode,replit,arduino,ubuntu,kali,redhat,debian,discord"/>
 </div>
 
+<br>
+
 <!-- TRYHACKME -->
 <div align="center">
   <a href="https://tryhackme.com/p/Maarckz">
     <img src="https://tryhackme-badges.s3.amazonaws.com/Maarckz.png?update=1" alt="Maarckz"/>
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://tryhackme.com/p/Maarckz">
-    <img src="https://cdn-images.tryhackme.com/public-profile/Maarckz/badge-dark-0fcead3454c0.png" alt="Maarckz's TryHackMe badge." width="400">
   </a>
 </div>
 
